@@ -1,5 +1,6 @@
 # CSE 456 – Lab 04
 
+github link: https://github.com/haunguyenk12/CSE456_Lab4.git
 
 
 ## 1. Setup Steps
@@ -11,7 +12,7 @@
 
 ### Step 1 – Clone the Repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/haunguyenk12/CSE456_Lab4.git
 cd Lab4
 ```
 
