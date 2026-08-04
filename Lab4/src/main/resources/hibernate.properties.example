@@ -1,0 +1,7 @@
+hibernate.connection.driver_class=com.mysql.cj.jdbc.Driver
+hibernate.connection.url=jdbc:mysql://localhost:3306/cse456_lab04
+hibernate.connection.username=root
+hibernate.connection.password=YOUR_PASSWORD_HERE
+hibernate.hbm2ddl.auto=update
+hibernate.show_sql=false
+hibernate.format_sql=true
